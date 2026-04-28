@@ -1,0 +1,21 @@
+:root {
+  --navbar-background-color: #1a3f76;
+  --background-color: #f6f6fb;
+  --text-color: #ffffff;
+  --important-text-background-color: #9d9cb5;
+  --alternative-text-color: #161414;
+  --border-color: #cccccc;
+
+  --primary-color: #317cb9;
+  --secondary-color: #d3d3eb;
+
+  --death-patient-background-color: #fdf1eb;
+  --death-patient-color: #ee0000;
+  --navbar-height: 64px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
